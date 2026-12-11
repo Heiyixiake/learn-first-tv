@@ -1,0 +1,6731 @@
+{
+  "title": "US K-8 offline question bank",
+  "gradeRange": "1-8",
+  "subjects": [
+    "math",
+    "ela",
+    "science"
+  ],
+  "questions": [
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 10 + 15?",
+      "options": [
+        "27",
+        "26",
+        "24",
+        "25"
+      ],
+      "answer": 3,
+      "explanation": "Compute step by step: What is 10 + 15?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 12 - 12?",
+      "options": [
+        "0",
+        "6",
+        "2",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Compute step by step: What is 12 - 12?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 13 + 20?",
+      "options": [
+        "32",
+        "35",
+        "33",
+        "34"
+      ],
+      "answer": 2,
+      "explanation": "Compute step by step: What is 13 + 20?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 20 - 1?",
+      "options": [
+        "19",
+        "18",
+        "20",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "Compute step by step: What is 20 - 1?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 6 + 9?",
+      "options": [
+        "17",
+        "16",
+        "14",
+        "15"
+      ],
+      "answer": 3,
+      "explanation": "Compute step by step: What is 6 + 9?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 11 - 11?",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Compute step by step: What is 11 - 11?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 9 + 12?",
+      "options": [
+        "21",
+        "22",
+        "23",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "Compute step by step: What is 9 + 12?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 20 - 4?",
+      "options": [
+        "15",
+        "16",
+        "18",
+        "17"
+      ],
+      "answer": 1,
+      "explanation": "Compute step by step: What is 20 - 4?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 14 + 12?",
+      "options": [
+        "26",
+        "27",
+        "28",
+        "25"
+      ],
+      "answer": 0,
+      "explanation": "Compute step by step: What is 14 + 12?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 20 - 19?",
+      "options": [
+        "0",
+        "3",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Compute step by step: What is 20 - 19?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 6 + 12?",
+      "options": [
+        "17",
+        "19",
+        "18",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "Compute step by step: What is 6 + 12?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 11 - 7?",
+      "options": [
+        "6",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Compute step by step: What is 11 - 7?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 20 + 8?",
+      "options": [
+        "29",
+        "28",
+        "27",
+        "30"
+      ],
+      "answer": 1,
+      "explanation": "Compute step by step: What is 20 + 8?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 9 - 8?",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "Compute step by step: What is 9 - 8?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 13 + 16?",
+      "options": [
+        "29",
+        "28",
+        "31",
+        "30"
+      ],
+      "answer": 0,
+      "explanation": "Compute step by step: What is 13 + 16?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 10 - 8?",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "Compute step by step: What is 10 - 8?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 11 + 8?",
+      "options": [
+        "21",
+        "18",
+        "19",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "Compute step by step: What is 11 + 8?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 18 - 12?",
+      "options": [
+        "7",
+        "6",
+        "5",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "Compute step by step: What is 18 - 12?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 14 + 8?",
+      "options": [
+        "21",
+        "24",
+        "23",
+        "22"
+      ],
+      "answer": 3,
+      "explanation": "Compute step by step: What is 14 + 8?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "text": "What is 19 - 18?",
+      "options": [
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Compute step by step: What is 19 - 18?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'big' mean?",
+      "options": [
+        "little",
+        "large",
+        "unhappy",
+        "glad"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'small' mean?",
+      "options": [
+        "unhappy",
+        "large",
+        "glad",
+        "little"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'happy' mean?",
+      "options": [
+        "glad",
+        "little",
+        "unhappy",
+        "large"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'sad' mean?",
+      "options": [
+        "unhappy",
+        "little",
+        "glad",
+        "large"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'fast' mean?",
+      "options": [
+        "large",
+        "quick",
+        "little",
+        "glad"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'slow' mean?",
+      "options": [
+        "little",
+        "large",
+        "sluggish",
+        "glad"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'big' mean?",
+      "options": [
+        "large",
+        "glad",
+        "little",
+        "unhappy"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'small' mean?",
+      "options": [
+        "unhappy",
+        "little",
+        "large",
+        "glad"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'happy' mean?",
+      "options": [
+        "large",
+        "little",
+        "unhappy",
+        "glad"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'sad' mean?",
+      "options": [
+        "large",
+        "unhappy",
+        "glad",
+        "little"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'fast' mean?",
+      "options": [
+        "glad",
+        "large",
+        "little",
+        "quick"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'slow' mean?",
+      "options": [
+        "glad",
+        "large",
+        "little",
+        "sluggish"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'big' mean?",
+      "options": [
+        "little",
+        "large",
+        "unhappy",
+        "glad"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'small' mean?",
+      "options": [
+        "little",
+        "large",
+        "glad",
+        "unhappy"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'happy' mean?",
+      "options": [
+        "little",
+        "unhappy",
+        "glad",
+        "large"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'sad' mean?",
+      "options": [
+        "little",
+        "unhappy",
+        "large",
+        "glad"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'fast' mean?",
+      "options": [
+        "little",
+        "glad",
+        "quick",
+        "large"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'slow' mean?",
+      "options": [
+        "large",
+        "little",
+        "sluggish",
+        "glad"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'big' mean?",
+      "options": [
+        "unhappy",
+        "glad",
+        "little",
+        "large"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "ela",
+      "text": "What does 'small' mean?",
+      "options": [
+        "little",
+        "large",
+        "unhappy",
+        "glad"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "A baby frog is called a",
+      "options": [
+        "calf",
+        "kitten",
+        "puppy",
+        "tadpole"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "Plants need ____ to make food.",
+      "options": [
+        "ice",
+        "moonlight",
+        "candy",
+        "sunlight"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "Which animal can fly?",
+      "options": [
+        "whale",
+        "bat",
+        "frog",
+        "penguin"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "A baby frog is called a",
+      "options": [
+        "calf",
+        "tadpole",
+        "puppy",
+        "kitten"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "Plants need ____ to make food.",
+      "options": [
+        "moonlight",
+        "sunlight",
+        "candy",
+        "ice"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "Which animal can fly?",
+      "options": [
+        "penguin",
+        "bat",
+        "frog",
+        "whale"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "A baby frog is called a",
+      "options": [
+        "kitten",
+        "calf",
+        "tadpole",
+        "puppy"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "Plants need ____ to make food.",
+      "options": [
+        "candy",
+        "sunlight",
+        "ice",
+        "moonlight"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "Which animal can fly?",
+      "options": [
+        "penguin",
+        "frog",
+        "whale",
+        "bat"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "A baby frog is called a",
+      "options": [
+        "calf",
+        "puppy",
+        "tadpole",
+        "kitten"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "Plants need ____ to make food.",
+      "options": [
+        "candy",
+        "moonlight",
+        "sunlight",
+        "ice"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "Which animal can fly?",
+      "options": [
+        "bat",
+        "whale",
+        "frog",
+        "penguin"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "A baby frog is called a",
+      "options": [
+        "calf",
+        "kitten",
+        "puppy",
+        "tadpole"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "Plants need ____ to make food.",
+      "options": [
+        "ice",
+        "candy",
+        "moonlight",
+        "sunlight"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "Which animal can fly?",
+      "options": [
+        "bat",
+        "whale",
+        "frog",
+        "penguin"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "A baby frog is called a",
+      "options": [
+        "tadpole",
+        "puppy",
+        "calf",
+        "kitten"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "Plants need ____ to make food.",
+      "options": [
+        "ice",
+        "sunlight",
+        "moonlight",
+        "candy"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "Which animal can fly?",
+      "options": [
+        "whale",
+        "penguin",
+        "bat",
+        "frog"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "A baby frog is called a",
+      "options": [
+        "tadpole",
+        "calf",
+        "puppy",
+        "kitten"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "text": "Plants need ____ to make food.",
+      "options": [
+        "candy",
+        "moonlight",
+        "ice",
+        "sunlight"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 7 + 13?",
+      "options": [
+        "22",
+        "20",
+        "19",
+        "21"
+      ],
+      "answer": 1,
+      "explanation": "Compute step by step: What is 7 + 13?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 19 - 15?",
+      "options": [
+        "3",
+        "6",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Compute step by step: What is 19 - 15?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 11 + 1?",
+      "options": [
+        "11",
+        "13",
+        "14",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "Compute step by step: What is 11 + 1?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 18 - 13?",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "Compute step by step: What is 18 - 13?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 4 + 4?",
+      "options": [
+        "8",
+        "10",
+        "9",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "Compute step by step: What is 4 + 4?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 12 - 11?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "Compute step by step: What is 12 - 11?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 8 + 14?",
+      "options": [
+        "22",
+        "23",
+        "24",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "Compute step by step: What is 8 + 14?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 19 - 19?",
+      "options": [
+        "2",
+        "1",
+        "6",
+        "0"
+      ],
+      "answer": 3,
+      "explanation": "Compute step by step: What is 19 - 19?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 19 + 6?",
+      "options": [
+        "25",
+        "27",
+        "24",
+        "26"
+      ],
+      "answer": 0,
+      "explanation": "Compute step by step: What is 19 + 6?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 17 - 17?",
+      "options": [
+        "1",
+        "6",
+        "2",
+        "0"
+      ],
+      "answer": 3,
+      "explanation": "Compute step by step: What is 17 - 17?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 12 + 5?",
+      "options": [
+        "18",
+        "19",
+        "17",
+        "16"
+      ],
+      "answer": 2,
+      "explanation": "Compute step by step: What is 12 + 5?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 11 - 2?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "Compute step by step: What is 11 - 2?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 11 + 8?",
+      "options": [
+        "21",
+        "18",
+        "20",
+        "19"
+      ],
+      "answer": 3,
+      "explanation": "Compute step by step: What is 11 + 8?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 5 - 4?",
+      "options": [
+        "0",
+        "3",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Compute step by step: What is 5 - 4?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 8 + 12?",
+      "options": [
+        "22",
+        "20",
+        "19",
+        "21"
+      ],
+      "answer": 1,
+      "explanation": "Compute step by step: What is 8 + 12?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 9 - 3?",
+      "options": [
+        "6",
+        "5",
+        "8",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "Compute step by step: What is 9 - 3?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 11 + 19?",
+      "options": [
+        "32",
+        "29",
+        "30",
+        "31"
+      ],
+      "answer": 2,
+      "explanation": "Compute step by step: What is 11 + 19?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 15 - 13?",
+      "options": [
+        "4",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Compute step by step: What is 15 - 13?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 20 + 10?",
+      "options": [
+        "32",
+        "29",
+        "31",
+        "30"
+      ],
+      "answer": 3,
+      "explanation": "Compute step by step: What is 20 + 10?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "math",
+      "text": "What is 5 - 5?",
+      "options": [
+        "2",
+        "0",
+        "6",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "Compute step by step: What is 5 - 5?",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'begin' mean?",
+      "options": [
+        "see",
+        "assist",
+        "start",
+        "finish"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'end' mean?",
+      "options": [
+        "see",
+        "finish",
+        "start",
+        "assist"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'help' mean?",
+      "options": [
+        "see",
+        "assist",
+        "start",
+        "finish"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'look' mean?",
+      "options": [
+        "finish",
+        "see",
+        "assist",
+        "start"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'talk' mean?",
+      "options": [
+        "finish",
+        "speak",
+        "assist",
+        "start"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'walk' mean?",
+      "options": [
+        "assist",
+        "stroll",
+        "start",
+        "finish"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'begin' mean?",
+      "options": [
+        "finish",
+        "see",
+        "start",
+        "assist"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'end' mean?",
+      "options": [
+        "see",
+        "assist",
+        "finish",
+        "start"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'help' mean?",
+      "options": [
+        "assist",
+        "start",
+        "finish",
+        "see"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'look' mean?",
+      "options": [
+        "assist",
+        "finish",
+        "start",
+        "see"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'talk' mean?",
+      "options": [
+        "start",
+        "finish",
+        "assist",
+        "speak"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'walk' mean?",
+      "options": [
+        "finish",
+        "assist",
+        "stroll",
+        "start"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'begin' mean?",
+      "options": [
+        "assist",
+        "see",
+        "start",
+        "finish"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'end' mean?",
+      "options": [
+        "finish",
+        "see",
+        "start",
+        "assist"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'help' mean?",
+      "options": [
+        "start",
+        "see",
+        "finish",
+        "assist"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'look' mean?",
+      "options": [
+        "start",
+        "see",
+        "finish",
+        "assist"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'talk' mean?",
+      "options": [
+        "assist",
+        "finish",
+        "speak",
+        "start"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'walk' mean?",
+      "options": [
+        "finish",
+        "start",
+        "stroll",
+        "assist"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'begin' mean?",
+      "options": [
+        "start",
+        "finish",
+        "see",
+        "assist"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "ela",
+      "text": "What does 'end' mean?",
+      "options": [
+        "assist",
+        "finish",
+        "see",
+        "start"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "Water freezes at",
+      "options": [
+        "0 C",
+        "10 C",
+        "100 C",
+        "20 C"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "The sun is a",
+      "options": [
+        "planet",
+        "moon",
+        "comet",
+        "star"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "A caterpillar becomes a",
+      "options": [
+        "beetle",
+        "ant",
+        "bee",
+        "butterfly"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "Water freezes at",
+      "options": [
+        "10 C",
+        "100 C",
+        "20 C",
+        "0 C"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "The sun is a",
+      "options": [
+        "comet",
+        "star",
+        "moon",
+        "planet"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "A caterpillar becomes a",
+      "options": [
+        "ant",
+        "beetle",
+        "bee",
+        "butterfly"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "Water freezes at",
+      "options": [
+        "100 C",
+        "10 C",
+        "20 C",
+        "0 C"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "The sun is a",
+      "options": [
+        "moon",
+        "star",
+        "planet",
+        "comet"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "A caterpillar becomes a",
+      "options": [
+        "beetle",
+        "ant",
+        "butterfly",
+        "bee"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "Water freezes at",
+      "options": [
+        "20 C",
+        "0 C",
+        "100 C",
+        "10 C"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "The sun is a",
+      "options": [
+        "planet",
+        "star",
+        "comet",
+        "moon"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "A caterpillar becomes a",
+      "options": [
+        "ant",
+        "bee",
+        "beetle",
+        "butterfly"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "Water freezes at",
+      "options": [
+        "100 C",
+        "0 C",
+        "10 C",
+        "20 C"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "The sun is a",
+      "options": [
+        "star",
+        "moon",
+        "planet",
+        "comet"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "A caterpillar becomes a",
+      "options": [
+        "ant",
+        "beetle",
+        "bee",
+        "butterfly"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "Water freezes at",
+      "options": [
+        "10 C",
+        "100 C",
+        "0 C",
+        "20 C"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "The sun is a",
+      "options": [
+        "comet",
+        "moon",
+        "star",
+        "planet"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "A caterpillar becomes a",
+      "options": [
+        "bee",
+        "butterfly",
+        "beetle",
+        "ant"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "Water freezes at",
+      "options": [
+        "10 C",
+        "100 C",
+        "20 C",
+        "0 C"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 2,
+      "subject": "science",
+      "text": "The sun is a",
+      "options": [
+        "comet",
+        "star",
+        "moon",
+        "planet"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 10 x 9?",
+      "options": [
+        "91",
+        "99",
+        "81",
+        "90"
+      ],
+      "answer": 3,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 22 ÷ 2?",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 2 x 2?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 6 ÷ 3?",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 2 x 7?",
+      "options": [
+        "14",
+        "7",
+        "15",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 16 ÷ 2?",
+      "options": [
+        "10",
+        "9",
+        "6",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 10 x 6?",
+      "options": [
+        "60",
+        "61",
+        "66",
+        "54"
+      ],
+      "answer": 0,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 45 ÷ 5?",
+      "options": [
+        "14",
+        "10",
+        "9",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 4 x 2?",
+      "options": [
+        "9",
+        "6",
+        "10",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 18 ÷ 9?",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "11"
+      ],
+      "answer": 2,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 4 x 4?",
+      "options": [
+        "12",
+        "20",
+        "17",
+        "16"
+      ],
+      "answer": 3,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 14 ÷ 7?",
+      "options": [
+        "2",
+        "9",
+        "3",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 11 x 9?",
+      "options": [
+        "99",
+        "90",
+        "100",
+        "108"
+      ],
+      "answer": 0,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 72 ÷ 9?",
+      "options": [
+        "9",
+        "1",
+        "17",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 2 x 4?",
+      "options": [
+        "8",
+        "12",
+        "4",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 24 ÷ 2?",
+      "options": [
+        "10",
+        "13",
+        "14",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 11 x 6?",
+      "options": [
+        "66",
+        "60",
+        "67",
+        "72"
+      ],
+      "answer": 0,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 30 ÷ 6?",
+      "options": [
+        "11",
+        "5",
+        "1",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 11 x 9?",
+      "options": [
+        "100",
+        "90",
+        "99",
+        "108"
+      ],
+      "answer": 2,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 27 ÷ 3?",
+      "options": [
+        "6",
+        "9",
+        "10",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'brave' mean?",
+      "options": [
+        "courageous",
+        "unclean",
+        "clever",
+        "peaceful"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'bright' mean?",
+      "options": [
+        "clever",
+        "peaceful",
+        "unclean",
+        "courageous"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'calm' mean?",
+      "options": [
+        "courageous",
+        "clever",
+        "peaceful",
+        "unclean"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'dirty' mean?",
+      "options": [
+        "clever",
+        "courageous",
+        "peaceful",
+        "unclean"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'quiet' mean?",
+      "options": [
+        "silent",
+        "courageous",
+        "clever",
+        "peaceful"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'quick' mean?",
+      "options": [
+        "peaceful",
+        "clever",
+        "rapid",
+        "courageous"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'brave' mean?",
+      "options": [
+        "clever",
+        "unclean",
+        "courageous",
+        "peaceful"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'bright' mean?",
+      "options": [
+        "unclean",
+        "clever",
+        "courageous",
+        "peaceful"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'calm' mean?",
+      "options": [
+        "clever",
+        "unclean",
+        "courageous",
+        "peaceful"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'dirty' mean?",
+      "options": [
+        "courageous",
+        "clever",
+        "peaceful",
+        "unclean"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'quiet' mean?",
+      "options": [
+        "silent",
+        "courageous",
+        "peaceful",
+        "clever"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'quick' mean?",
+      "options": [
+        "rapid",
+        "courageous",
+        "peaceful",
+        "clever"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'brave' mean?",
+      "options": [
+        "clever",
+        "peaceful",
+        "courageous",
+        "unclean"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'bright' mean?",
+      "options": [
+        "peaceful",
+        "clever",
+        "unclean",
+        "courageous"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'calm' mean?",
+      "options": [
+        "courageous",
+        "unclean",
+        "clever",
+        "peaceful"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'dirty' mean?",
+      "options": [
+        "unclean",
+        "peaceful",
+        "clever",
+        "courageous"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'quiet' mean?",
+      "options": [
+        "courageous",
+        "silent",
+        "peaceful",
+        "clever"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'quick' mean?",
+      "options": [
+        "peaceful",
+        "courageous",
+        "clever",
+        "rapid"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'brave' mean?",
+      "options": [
+        "clever",
+        "unclean",
+        "courageous",
+        "peaceful"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "ela",
+      "text": "What does 'bright' mean?",
+      "options": [
+        "courageous",
+        "peaceful",
+        "clever",
+        "unclean"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "Which force pulls objects down?",
+      "options": [
+        "friction",
+        "magnetism",
+        "wind",
+        "gravity"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "The Earth has one natural",
+      "options": [
+        "galaxy",
+        "star",
+        "planet",
+        "moon"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "A seedling grows best in",
+      "options": [
+        "soil",
+        "plastic",
+        "sand",
+        "rock"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "Which force pulls objects down?",
+      "options": [
+        "gravity",
+        "magnetism",
+        "friction",
+        "wind"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "The Earth has one natural",
+      "options": [
+        "star",
+        "galaxy",
+        "planet",
+        "moon"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "A seedling grows best in",
+      "options": [
+        "rock",
+        "soil",
+        "plastic",
+        "sand"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "Which force pulls objects down?",
+      "options": [
+        "gravity",
+        "friction",
+        "wind",
+        "magnetism"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "The Earth has one natural",
+      "options": [
+        "star",
+        "moon",
+        "planet",
+        "galaxy"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "A seedling grows best in",
+      "options": [
+        "sand",
+        "rock",
+        "plastic",
+        "soil"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "Which force pulls objects down?",
+      "options": [
+        "friction",
+        "wind",
+        "gravity",
+        "magnetism"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "The Earth has one natural",
+      "options": [
+        "planet",
+        "moon",
+        "star",
+        "galaxy"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "A seedling grows best in",
+      "options": [
+        "rock",
+        "plastic",
+        "soil",
+        "sand"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "Which force pulls objects down?",
+      "options": [
+        "wind",
+        "friction",
+        "gravity",
+        "magnetism"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "The Earth has one natural",
+      "options": [
+        "planet",
+        "star",
+        "galaxy",
+        "moon"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "A seedling grows best in",
+      "options": [
+        "plastic",
+        "soil",
+        "sand",
+        "rock"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "Which force pulls objects down?",
+      "options": [
+        "magnetism",
+        "wind",
+        "gravity",
+        "friction"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "The Earth has one natural",
+      "options": [
+        "galaxy",
+        "planet",
+        "star",
+        "moon"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "A seedling grows best in",
+      "options": [
+        "soil",
+        "rock",
+        "sand",
+        "plastic"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "Which force pulls objects down?",
+      "options": [
+        "magnetism",
+        "wind",
+        "friction",
+        "gravity"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "science",
+      "text": "The Earth has one natural",
+      "options": [
+        "galaxy",
+        "planet",
+        "star",
+        "moon"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 9 x 9?",
+      "options": [
+        "90",
+        "82",
+        "81",
+        "72"
+      ],
+      "answer": 2,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 24 ÷ 2?",
+      "options": [
+        "10",
+        "14",
+        "12",
+        "13"
+      ],
+      "answer": 2,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 2 x 4?",
+      "options": [
+        "12",
+        "8",
+        "9",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 84 ÷ 7?",
+      "options": [
+        "19",
+        "13",
+        "12",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 2 x 6?",
+      "options": [
+        "13",
+        "18",
+        "6",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 18 ÷ 6?",
+      "options": [
+        "4",
+        "3",
+        "1",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 4 x 2?",
+      "options": [
+        "9",
+        "8",
+        "10",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 18 ÷ 6?",
+      "options": [
+        "9",
+        "3",
+        "4",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 11 x 8?",
+      "options": [
+        "80",
+        "96",
+        "89",
+        "88"
+      ],
+      "answer": 3,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 48 ÷ 4?",
+      "options": [
+        "8",
+        "16",
+        "12",
+        "13"
+      ],
+      "answer": 2,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 6 x 3?",
+      "options": [
+        "19",
+        "18",
+        "15",
+        "21"
+      ],
+      "answer": 1,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 72 ÷ 6?",
+      "options": [
+        "12",
+        "13",
+        "18",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 10 x 9?",
+      "options": [
+        "90",
+        "99",
+        "91",
+        "81"
+      ],
+      "answer": 0,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 22 ÷ 2?",
+      "options": [
+        "11",
+        "13",
+        "9",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 9 x 6?",
+      "options": [
+        "55",
+        "54",
+        "60",
+        "48"
+      ],
+      "answer": 1,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 63 ÷ 7?",
+      "options": [
+        "10",
+        "16",
+        "9",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 12 x 7?",
+      "options": [
+        "77",
+        "91",
+        "84",
+        "85"
+      ],
+      "answer": 2,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 21 ÷ 7?",
+      "options": [
+        "4",
+        "10",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 8 x 2?",
+      "options": [
+        "18",
+        "14",
+        "16",
+        "17"
+      ],
+      "answer": 2,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 9 ÷ 3?",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'ancient' mean?",
+      "options": [
+        "very old",
+        "very large",
+        "eager to learn",
+        "kind and soft"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'curious' mean?",
+      "options": [
+        "eager to learn",
+        "very large",
+        "very old",
+        "kind and soft"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'gentle' mean?",
+      "options": [
+        "very old",
+        "very large",
+        "eager to learn",
+        "kind and soft"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'huge' mean?",
+      "options": [
+        "very large",
+        "very old",
+        "kind and soft",
+        "eager to learn"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'necessary' mean?",
+      "options": [
+        "very old",
+        "needed",
+        "eager to learn",
+        "kind and soft"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'rare' mean?",
+      "options": [
+        "not common",
+        "kind and soft",
+        "eager to learn",
+        "very old"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'ancient' mean?",
+      "options": [
+        "very large",
+        "very old",
+        "eager to learn",
+        "kind and soft"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'curious' mean?",
+      "options": [
+        "eager to learn",
+        "kind and soft",
+        "very old",
+        "very large"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'gentle' mean?",
+      "options": [
+        "very large",
+        "eager to learn",
+        "very old",
+        "kind and soft"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'huge' mean?",
+      "options": [
+        "very old",
+        "kind and soft",
+        "eager to learn",
+        "very large"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'necessary' mean?",
+      "options": [
+        "kind and soft",
+        "needed",
+        "eager to learn",
+        "very old"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'rare' mean?",
+      "options": [
+        "kind and soft",
+        "very old",
+        "not common",
+        "eager to learn"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'ancient' mean?",
+      "options": [
+        "very large",
+        "eager to learn",
+        "very old",
+        "kind and soft"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'curious' mean?",
+      "options": [
+        "very old",
+        "very large",
+        "kind and soft",
+        "eager to learn"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'gentle' mean?",
+      "options": [
+        "very large",
+        "kind and soft",
+        "eager to learn",
+        "very old"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'huge' mean?",
+      "options": [
+        "very old",
+        "very large",
+        "eager to learn",
+        "kind and soft"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'necessary' mean?",
+      "options": [
+        "eager to learn",
+        "very old",
+        "kind and soft",
+        "needed"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'rare' mean?",
+      "options": [
+        "eager to learn",
+        "very old",
+        "not common",
+        "kind and soft"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'ancient' mean?",
+      "options": [
+        "kind and soft",
+        "very large",
+        "eager to learn",
+        "very old"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "ela",
+      "text": "What does 'curious' mean?",
+      "options": [
+        "kind and soft",
+        "eager to learn",
+        "very old",
+        "very large"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "Energy from the sun is called",
+      "options": [
+        "solar energy",
+        "sound energy",
+        "wind energy",
+        "nuclear energy"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "Which is a renewable resource?",
+      "options": [
+        "natural gas",
+        "wind",
+        "oil",
+        "coal"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "A frog is a",
+      "options": [
+        "reptile",
+        "amphibian",
+        "bird",
+        "mammal"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "Energy from the sun is called",
+      "options": [
+        "sound energy",
+        "wind energy",
+        "nuclear energy",
+        "solar energy"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "Which is a renewable resource?",
+      "options": [
+        "natural gas",
+        "coal",
+        "oil",
+        "wind"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "A frog is a",
+      "options": [
+        "reptile",
+        "amphibian",
+        "mammal",
+        "bird"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "Energy from the sun is called",
+      "options": [
+        "sound energy",
+        "wind energy",
+        "solar energy",
+        "nuclear energy"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "Which is a renewable resource?",
+      "options": [
+        "oil",
+        "natural gas",
+        "wind",
+        "coal"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "A frog is a",
+      "options": [
+        "mammal",
+        "reptile",
+        "amphibian",
+        "bird"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "Energy from the sun is called",
+      "options": [
+        "wind energy",
+        "sound energy",
+        "solar energy",
+        "nuclear energy"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "Which is a renewable resource?",
+      "options": [
+        "coal",
+        "wind",
+        "oil",
+        "natural gas"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "A frog is a",
+      "options": [
+        "mammal",
+        "bird",
+        "reptile",
+        "amphibian"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "Energy from the sun is called",
+      "options": [
+        "wind energy",
+        "solar energy",
+        "nuclear energy",
+        "sound energy"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "Which is a renewable resource?",
+      "options": [
+        "wind",
+        "natural gas",
+        "coal",
+        "oil"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "A frog is a",
+      "options": [
+        "mammal",
+        "bird",
+        "amphibian",
+        "reptile"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "Energy from the sun is called",
+      "options": [
+        "wind energy",
+        "sound energy",
+        "solar energy",
+        "nuclear energy"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "Which is a renewable resource?",
+      "options": [
+        "natural gas",
+        "oil",
+        "coal",
+        "wind"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "A frog is a",
+      "options": [
+        "amphibian",
+        "mammal",
+        "reptile",
+        "bird"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "Energy from the sun is called",
+      "options": [
+        "wind energy",
+        "solar energy",
+        "nuclear energy",
+        "sound energy"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "science",
+      "text": "Which is a renewable resource?",
+      "options": [
+        "wind",
+        "oil",
+        "coal",
+        "natural gas"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 50% of 17?",
+      "options": [
+        "6.5",
+        "9.5",
+        "8.5",
+        "10.2"
+      ],
+      "answer": 2,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 20% of 19?",
+      "options": [
+        "4.8",
+        "1.8",
+        "5.7",
+        "3.8"
+      ],
+      "answer": 3,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 10% of 64?",
+      "options": [
+        "6.4",
+        "4.4",
+        "12.8",
+        "7.4"
+      ],
+      "answer": 0,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 50% of 63?",
+      "options": [
+        "31.5",
+        "37.8",
+        "29.5",
+        "32.5"
+      ],
+      "answer": 0,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 25% of 31?",
+      "options": [
+        "8.75",
+        "10.85",
+        "5.75",
+        "7.75"
+      ],
+      "answer": 3,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 25% of 20?",
+      "options": [
+        "7",
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 50% of 71?",
+      "options": [
+        "42.6",
+        "33.5",
+        "35.5",
+        "36.5"
+      ],
+      "answer": 2,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 25% of 49?",
+      "options": [
+        "10.25",
+        "13.25",
+        "12.25",
+        "17.15"
+      ],
+      "answer": 2,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 20% of 23?",
+      "options": [
+        "6.9",
+        "4.6",
+        "5.6",
+        "2.6"
+      ],
+      "answer": 1,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 50% of 49?",
+      "options": [
+        "29.4",
+        "22.5",
+        "25.5",
+        "24.5"
+      ],
+      "answer": 3,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 10% of 52?",
+      "options": [
+        "10.4",
+        "5.2",
+        "3.2",
+        "6.2"
+      ],
+      "answer": 1,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 25% of 33?",
+      "options": [
+        "9.25",
+        "8.25",
+        "11.55",
+        "6.25"
+      ],
+      "answer": 1,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 10% of 18?",
+      "options": [
+        "0",
+        "2.8",
+        "1.8",
+        "3.6"
+      ],
+      "answer": 2,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 10% of 87?",
+      "options": [
+        "9.7",
+        "6.7",
+        "17.4",
+        "8.7"
+      ],
+      "answer": 3,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 20% of 54?",
+      "options": [
+        "8.8",
+        "16.2",
+        "11.8",
+        "10.8"
+      ],
+      "answer": 3,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 10% of 36?",
+      "options": [
+        "1.6",
+        "7.2",
+        "4.6",
+        "3.6"
+      ],
+      "answer": 3,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 20% of 25?",
+      "options": [
+        "6",
+        "7.5",
+        "3",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 50% of 37?",
+      "options": [
+        "22.2",
+        "18.5",
+        "19.5",
+        "16.5"
+      ],
+      "answer": 1,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 25% of 62?",
+      "options": [
+        "16.5",
+        "21.7",
+        "13.5",
+        "15.5"
+      ],
+      "answer": 3,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
+      "text": "What is 10% of 32?",
+      "options": [
+        "4.2",
+        "6.4",
+        "1.2",
+        "3.2"
+      ],
+      "answer": 3,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'abundant' mean?",
+      "options": [
+        "plentiful",
+        "reduce",
+        "clear",
+        "save"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'conserve' mean?",
+      "options": [
+        "plentiful",
+        "reduce",
+        "save",
+        "clear"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'diminish' mean?",
+      "options": [
+        "reduce",
+        "plentiful",
+        "save",
+        "clear"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'evident' mean?",
+      "options": [
+        "reduce",
+        "plentiful",
+        "save",
+        "clear"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'frequent' mean?",
+      "options": [
+        "often happening",
+        "save",
+        "reduce",
+        "plentiful"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'gather' mean?",
+      "options": [
+        "save",
+        "collect",
+        "reduce",
+        "plentiful"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'abundant' mean?",
+      "options": [
+        "save",
+        "clear",
+        "plentiful",
+        "reduce"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'conserve' mean?",
+      "options": [
+        "reduce",
+        "save",
+        "plentiful",
+        "clear"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'diminish' mean?",
+      "options": [
+        "clear",
+        "reduce",
+        "plentiful",
+        "save"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'evident' mean?",
+      "options": [
+        "save",
+        "reduce",
+        "clear",
+        "plentiful"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'frequent' mean?",
+      "options": [
+        "often happening",
+        "reduce",
+        "plentiful",
+        "save"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'gather' mean?",
+      "options": [
+        "save",
+        "collect",
+        "reduce",
+        "plentiful"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'abundant' mean?",
+      "options": [
+        "clear",
+        "save",
+        "reduce",
+        "plentiful"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'conserve' mean?",
+      "options": [
+        "reduce",
+        "save",
+        "clear",
+        "plentiful"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'diminish' mean?",
+      "options": [
+        "clear",
+        "plentiful",
+        "reduce",
+        "save"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'evident' mean?",
+      "options": [
+        "reduce",
+        "plentiful",
+        "clear",
+        "save"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'frequent' mean?",
+      "options": [
+        "often happening",
+        "plentiful",
+        "reduce",
+        "save"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'gather' mean?",
+      "options": [
+        "plentiful",
+        "save",
+        "reduce",
+        "collect"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'abundant' mean?",
+      "options": [
+        "plentiful",
+        "save",
+        "clear",
+        "reduce"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "ela",
+      "text": "What does 'conserve' mean?",
+      "options": [
+        "plentiful",
+        "save",
+        "reduce",
+        "clear"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "The water cycle includes evaporation, condensation and",
+      "options": [
+        "digestion",
+        "precipitation",
+        "photosynthesis",
+        "respiration"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "Which planet is closest to the Sun?",
+      "options": [
+        "Mercury",
+        "Mars",
+        "Venus",
+        "Earth"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "A food chain starts with a",
+      "options": [
+        "producer",
+        "consumer",
+        "decomposer",
+        "predator"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "The water cycle includes evaporation, condensation and",
+      "options": [
+        "digestion",
+        "photosynthesis",
+        "respiration",
+        "precipitation"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "Which planet is closest to the Sun?",
+      "options": [
+        "Mars",
+        "Venus",
+        "Mercury",
+        "Earth"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "A food chain starts with a",
+      "options": [
+        "consumer",
+        "predator",
+        "producer",
+        "decomposer"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "The water cycle includes evaporation, condensation and",
+      "options": [
+        "precipitation",
+        "digestion",
+        "respiration",
+        "photosynthesis"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "Which planet is closest to the Sun?",
+      "options": [
+        "Mercury",
+        "Earth",
+        "Mars",
+        "Venus"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "A food chain starts with a",
+      "options": [
+        "producer",
+        "predator",
+        "consumer",
+        "decomposer"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "The water cycle includes evaporation, condensation and",
+      "options": [
+        "digestion",
+        "precipitation",
+        "photosynthesis",
+        "respiration"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "Which planet is closest to the Sun?",
+      "options": [
+        "Mercury",
+        "Mars",
+        "Venus",
+        "Earth"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "A food chain starts with a",
+      "options": [
+        "predator",
+        "producer",
+        "consumer",
+        "decomposer"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "The water cycle includes evaporation, condensation and",
+      "options": [
+        "photosynthesis",
+        "respiration",
+        "precipitation",
+        "digestion"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "Which planet is closest to the Sun?",
+      "options": [
+        "Earth",
+        "Mercury",
+        "Venus",
+        "Mars"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "A food chain starts with a",
+      "options": [
+        "consumer",
+        "predator",
+        "producer",
+        "decomposer"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "The water cycle includes evaporation, condensation and",
+      "options": [
+        "photosynthesis",
+        "respiration",
+        "digestion",
+        "precipitation"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "Which planet is closest to the Sun?",
+      "options": [
+        "Earth",
+        "Mercury",
+        "Venus",
+        "Mars"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "A food chain starts with a",
+      "options": [
+        "producer",
+        "decomposer",
+        "predator",
+        "consumer"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "The water cycle includes evaporation, condensation and",
+      "options": [
+        "digestion",
+        "photosynthesis",
+        "precipitation",
+        "respiration"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "science",
+      "text": "Which planet is closest to the Sun?",
+      "options": [
+        "Mercury",
+        "Earth",
+        "Venus",
+        "Mars"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 10% of 76?",
+      "options": [
+        "7.6",
+        "8.6",
+        "15.2",
+        "5.6"
+      ],
+      "answer": 0,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 25% of 38?",
+      "options": [
+        "13.3",
+        "7.5",
+        "9.5",
+        "10.5"
+      ],
+      "answer": 2,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 25% of 48?",
+      "options": [
+        "12",
+        "10",
+        "16.8",
+        "13"
+      ],
+      "answer": 0,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 25% of 45?",
+      "options": [
+        "11.25",
+        "12.25",
+        "15.75",
+        "9.25"
+      ],
+      "answer": 0,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 10% of 26?",
+      "options": [
+        "5.2",
+        "3.6",
+        "2.6",
+        "0.6"
+      ],
+      "answer": 2,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 50% of 76?",
+      "options": [
+        "45.6",
+        "36",
+        "39",
+        "38"
+      ],
+      "answer": 3,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 50% of 87?",
+      "options": [
+        "41.5",
+        "43.5",
+        "44.5",
+        "52.2"
+      ],
+      "answer": 1,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 10% of 42?",
+      "options": [
+        "4.2",
+        "5.2",
+        "2.2",
+        "8.4"
+      ],
+      "answer": 0,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 10% of 19?",
+      "options": [
+        "2.9",
+        "3.8",
+        "1.9",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 50% of 19?",
+      "options": [
+        "10.5",
+        "9.5",
+        "7.5",
+        "11.4"
+      ],
+      "answer": 1,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 50% of 53?",
+      "options": [
+        "24.5",
+        "31.8",
+        "27.5",
+        "26.5"
+      ],
+      "answer": 3,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 25% of 81?",
+      "options": [
+        "28.35",
+        "18.25",
+        "21.25",
+        "20.25"
+      ],
+      "answer": 3,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 20% of 60?",
+      "options": [
+        "10",
+        "13",
+        "18",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 50% of 17?",
+      "options": [
+        "8.5",
+        "9.5",
+        "10.2",
+        "6.5"
+      ],
+      "answer": 0,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 20% of 55?",
+      "options": [
+        "12",
+        "11",
+        "16.5",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 25% of 76?",
+      "options": [
+        "26.6",
+        "17",
+        "19",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 50% of 83?",
+      "options": [
+        "39.5",
+        "41.5",
+        "49.8",
+        "42.5"
+      ],
+      "answer": 1,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 10% of 34?",
+      "options": [
+        "3.4",
+        "6.8",
+        "4.4",
+        "1.4"
+      ],
+      "answer": 0,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 20% of 19?",
+      "options": [
+        "1.8",
+        "5.7",
+        "3.8",
+        "4.8"
+      ],
+      "answer": 2,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 20% of 32?",
+      "options": [
+        "7.4",
+        "6.4",
+        "4.4",
+        "9.6"
+      ],
+      "answer": 1,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'adapt' mean?",
+      "options": [
+        "necessary",
+        "compare differences",
+        "give reasons for",
+        "adjust"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'contrast' mean?",
+      "options": [
+        "give reasons for",
+        "necessary",
+        "compare differences",
+        "adjust"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'essential' mean?",
+      "options": [
+        "give reasons for",
+        "necessary",
+        "adjust",
+        "compare differences"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'justify' mean?",
+      "options": [
+        "compare differences",
+        "give reasons for",
+        "adjust",
+        "necessary"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'obtain' mean?",
+      "options": [
+        "necessary",
+        "get",
+        "compare differences",
+        "adjust"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'significant' mean?",
+      "options": [
+        "adjust",
+        "important",
+        "necessary",
+        "compare differences"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'adapt' mean?",
+      "options": [
+        "adjust",
+        "necessary",
+        "compare differences",
+        "give reasons for"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'contrast' mean?",
+      "options": [
+        "compare differences",
+        "adjust",
+        "give reasons for",
+        "necessary"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'essential' mean?",
+      "options": [
+        "necessary",
+        "compare differences",
+        "give reasons for",
+        "adjust"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'justify' mean?",
+      "options": [
+        "adjust",
+        "compare differences",
+        "necessary",
+        "give reasons for"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'obtain' mean?",
+      "options": [
+        "compare differences",
+        "adjust",
+        "get",
+        "necessary"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'significant' mean?",
+      "options": [
+        "compare differences",
+        "necessary",
+        "important",
+        "adjust"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'adapt' mean?",
+      "options": [
+        "compare differences",
+        "adjust",
+        "give reasons for",
+        "necessary"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'contrast' mean?",
+      "options": [
+        "necessary",
+        "adjust",
+        "compare differences",
+        "give reasons for"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'essential' mean?",
+      "options": [
+        "give reasons for",
+        "necessary",
+        "compare differences",
+        "adjust"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'justify' mean?",
+      "options": [
+        "necessary",
+        "adjust",
+        "give reasons for",
+        "compare differences"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'obtain' mean?",
+      "options": [
+        "adjust",
+        "get",
+        "necessary",
+        "compare differences"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'significant' mean?",
+      "options": [
+        "necessary",
+        "important",
+        "compare differences",
+        "adjust"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'adapt' mean?",
+      "options": [
+        "adjust",
+        "compare differences",
+        "give reasons for",
+        "necessary"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "ela",
+      "text": "What does 'contrast' mean?",
+      "options": [
+        "compare differences",
+        "adjust",
+        "necessary",
+        "give reasons for"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "The basic unit of life is the",
+      "options": [
+        "system",
+        "organ",
+        "tissue",
+        "cell"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "Which gas do plants absorb?",
+      "options": [
+        "nitrogen",
+        "helium",
+        "oxygen",
+        "carbon dioxide"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "A simple machine that lifts with a pivot is a",
+      "options": [
+        "screw",
+        "wheel",
+        "ramp",
+        "lever"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "The basic unit of life is the",
+      "options": [
+        "system",
+        "tissue",
+        "organ",
+        "cell"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "Which gas do plants absorb?",
+      "options": [
+        "carbon dioxide",
+        "oxygen",
+        "helium",
+        "nitrogen"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "A simple machine that lifts with a pivot is a",
+      "options": [
+        "ramp",
+        "screw",
+        "wheel",
+        "lever"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "The basic unit of life is the",
+      "options": [
+        "system",
+        "tissue",
+        "organ",
+        "cell"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "Which gas do plants absorb?",
+      "options": [
+        "nitrogen",
+        "carbon dioxide",
+        "oxygen",
+        "helium"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "A simple machine that lifts with a pivot is a",
+      "options": [
+        "lever",
+        "ramp",
+        "wheel",
+        "screw"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "The basic unit of life is the",
+      "options": [
+        "cell",
+        "organ",
+        "tissue",
+        "system"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "Which gas do plants absorb?",
+      "options": [
+        "oxygen",
+        "nitrogen",
+        "helium",
+        "carbon dioxide"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "A simple machine that lifts with a pivot is a",
+      "options": [
+        "screw",
+        "ramp",
+        "wheel",
+        "lever"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "The basic unit of life is the",
+      "options": [
+        "organ",
+        "tissue",
+        "system",
+        "cell"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "Which gas do plants absorb?",
+      "options": [
+        "carbon dioxide",
+        "nitrogen",
+        "helium",
+        "oxygen"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "A simple machine that lifts with a pivot is a",
+      "options": [
+        "screw",
+        "lever",
+        "wheel",
+        "ramp"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "The basic unit of life is the",
+      "options": [
+        "system",
+        "organ",
+        "cell",
+        "tissue"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "Which gas do plants absorb?",
+      "options": [
+        "oxygen",
+        "helium",
+        "carbon dioxide",
+        "nitrogen"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "A simple machine that lifts with a pivot is a",
+      "options": [
+        "screw",
+        "lever",
+        "wheel",
+        "ramp"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "The basic unit of life is the",
+      "options": [
+        "system",
+        "cell",
+        "organ",
+        "tissue"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "science",
+      "text": "Which gas do plants absorb?",
+      "options": [
+        "nitrogen",
+        "oxygen",
+        "helium",
+        "carbon dioxide"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 12x + 12 = 108",
+      "options": [
+        "10",
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 3x + 12 = 39",
+      "options": [
+        "10",
+        "8",
+        "9",
+        "11"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 7x + 16 = 30",
+      "options": [
+        "1",
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 10x + 15 = 55",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 11x + 10 = 32",
+      "options": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 3x + 13 = 22",
+      "options": [
+        "3",
+        "5",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 3x + 17 = 38",
+      "options": [
+        "8",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 3x + 3 = 15",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 5x + 2 = 37",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 5x + 3 = 28",
+      "options": [
+        "7",
+        "4",
+        "6",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 12x + 9 = 105",
+      "options": [
+        "10",
+        "9",
+        "8",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 10x + 6 = 86",
+      "options": [
+        "7",
+        "10",
+        "8",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 11x + 7 = 95",
+      "options": [
+        "7",
+        "10",
+        "8",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 2x + 17 = 29",
+      "options": [
+        "6",
+        "8",
+        "7",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 2x + 9 = 27",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "answer": 1,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 4x + 17 = 53",
+      "options": [
+        "8",
+        "9",
+        "11",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 6x + 10 = 46",
+      "options": [
+        "8",
+        "6",
+        "7",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 6x + 10 = 40",
+      "options": [
+        "4",
+        "5",
+        "7",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 7x + 2 = 51",
+      "options": [
+        "8",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 5x + 1 = 31",
+      "options": [
+        "8",
+        "7",
+        "6",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'analyze' mean?",
+      "options": [
+        "study parts of",
+        "varied",
+        "result",
+        "believable"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'consequence' mean?",
+      "options": [
+        "result",
+        "study parts of",
+        "believable",
+        "varied"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'credible' mean?",
+      "options": [
+        "result",
+        "believable",
+        "study parts of",
+        "varied"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'diverse' mean?",
+      "options": [
+        "believable",
+        "study parts of",
+        "varied",
+        "result"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'emphasize' mean?",
+      "options": [
+        "study parts of",
+        "stress",
+        "believable",
+        "result"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'relevant' mean?",
+      "options": [
+        "result",
+        "related",
+        "believable",
+        "study parts of"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'analyze' mean?",
+      "options": [
+        "result",
+        "believable",
+        "varied",
+        "study parts of"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'consequence' mean?",
+      "options": [
+        "varied",
+        "result",
+        "believable",
+        "study parts of"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'credible' mean?",
+      "options": [
+        "varied",
+        "study parts of",
+        "believable",
+        "result"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'diverse' mean?",
+      "options": [
+        "varied",
+        "study parts of",
+        "result",
+        "believable"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'emphasize' mean?",
+      "options": [
+        "stress",
+        "study parts of",
+        "believable",
+        "result"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'relevant' mean?",
+      "options": [
+        "result",
+        "believable",
+        "study parts of",
+        "related"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'analyze' mean?",
+      "options": [
+        "believable",
+        "varied",
+        "study parts of",
+        "result"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'consequence' mean?",
+      "options": [
+        "study parts of",
+        "result",
+        "varied",
+        "believable"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'credible' mean?",
+      "options": [
+        "believable",
+        "result",
+        "varied",
+        "study parts of"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'diverse' mean?",
+      "options": [
+        "study parts of",
+        "believable",
+        "varied",
+        "result"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'emphasize' mean?",
+      "options": [
+        "study parts of",
+        "result",
+        "believable",
+        "stress"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'relevant' mean?",
+      "options": [
+        "related",
+        "study parts of",
+        "result",
+        "believable"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'analyze' mean?",
+      "options": [
+        "result",
+        "varied",
+        "study parts of",
+        "believable"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "ela",
+      "text": "What does 'consequence' mean?",
+      "options": [
+        "study parts of",
+        "result",
+        "believable",
+        "varied"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "Photosynthesis converts light energy into",
+      "options": [
+        "sound energy",
+        "magnetic energy",
+        "chemical energy",
+        "heat only"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "Which part of the brain controls balance?",
+      "options": [
+        "cerebellum",
+        "hippocampus",
+        "brain stem",
+        " cerebrum"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "A catalyst changes the",
+      "options": [
+        "temperature of the room",
+        "mass of reactant",
+        "product color",
+        "reaction rate"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "Photosynthesis converts light energy into",
+      "options": [
+        "magnetic energy",
+        "chemical energy",
+        "heat only",
+        "sound energy"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "Which part of the brain controls balance?",
+      "options": [
+        "cerebellum",
+        "hippocampus",
+        "brain stem",
+        " cerebrum"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "A catalyst changes the",
+      "options": [
+        "product color",
+        "temperature of the room",
+        "reaction rate",
+        "mass of reactant"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "Photosynthesis converts light energy into",
+      "options": [
+        "heat only",
+        "chemical energy",
+        "magnetic energy",
+        "sound energy"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "Which part of the brain controls balance?",
+      "options": [
+        "cerebellum",
+        " cerebrum",
+        "brain stem",
+        "hippocampus"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "A catalyst changes the",
+      "options": [
+        "temperature of the room",
+        "mass of reactant",
+        "reaction rate",
+        "product color"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "Photosynthesis converts light energy into",
+      "options": [
+        "magnetic energy",
+        "chemical energy",
+        "sound energy",
+        "heat only"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "Which part of the brain controls balance?",
+      "options": [
+        "hippocampus",
+        "brain stem",
+        "cerebellum",
+        " cerebrum"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "A catalyst changes the",
+      "options": [
+        "temperature of the room",
+        "product color",
+        "mass of reactant",
+        "reaction rate"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "Photosynthesis converts light energy into",
+      "options": [
+        "magnetic energy",
+        "sound energy",
+        "chemical energy",
+        "heat only"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "Which part of the brain controls balance?",
+      "options": [
+        "hippocampus",
+        "brain stem",
+        " cerebrum",
+        "cerebellum"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "A catalyst changes the",
+      "options": [
+        "temperature of the room",
+        "product color",
+        "mass of reactant",
+        "reaction rate"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "Photosynthesis converts light energy into",
+      "options": [
+        "sound energy",
+        "heat only",
+        "magnetic energy",
+        "chemical energy"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "Which part of the brain controls balance?",
+      "options": [
+        "brain stem",
+        "cerebellum",
+        "hippocampus",
+        " cerebrum"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "A catalyst changes the",
+      "options": [
+        "reaction rate",
+        "mass of reactant",
+        "product color",
+        "temperature of the room"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "Photosynthesis converts light energy into",
+      "options": [
+        "chemical energy",
+        "magnetic energy",
+        "heat only",
+        "sound energy"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "science",
+      "text": "Which part of the brain controls balance?",
+      "options": [
+        "brain stem",
+        "hippocampus",
+        " cerebrum",
+        "cerebellum"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 6x + 16 = 28",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 3x + 19 = 40",
+      "options": [
+        "8",
+        "9",
+        "6",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 4x + 20 = 36",
+      "options": [
+        "6",
+        "5",
+        "3",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 9x + 3 = 21",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 9x + 17 = 80",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 3x + 12 = 24",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 3x + 15 = 30",
+      "options": [
+        "7",
+        "4",
+        "6",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 7x + 16 = 65",
+      "options": [
+        "8",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 12x + 17 = 125",
+      "options": [
+        "10",
+        "8",
+        "11",
+        "9"
+      ],
+      "answer": 3,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 8x + 9 = 33",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 8x + 7 = 79",
+      "options": [
+        "11",
+        "9",
+        "10",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 12x + 20 = 68",
+      "options": [
+        "6",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 3x + 2 = 11",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 8x + 18 = 82",
+      "options": [
+        "9",
+        "7",
+        "8",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 12x + 7 = 55",
+      "options": [
+        "6",
+        "5",
+        "3",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 8x + 17 = 41",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 8x + 10 = 74",
+      "options": [
+        "8",
+        "10",
+        "9",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 3x + 3 = 21",
+      "options": [
+        "8",
+        "7",
+        "6",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 7x + 10 = 59",
+      "options": [
+        "9",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 11x + 14 = 80",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'ambiguous' mean?",
+      "options": [
+        "unclear",
+        "new and creative",
+        "point of view",
+        "logical and clear"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'coherent' mean?",
+      "options": [
+        "unclear",
+        "logical and clear",
+        "point of view",
+        "new and creative"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'innovative' mean?",
+      "options": [
+        "unclear",
+        "point of view",
+        "new and creative",
+        "logical and clear"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'perspective' mean?",
+      "options": [
+        "logical and clear",
+        "unclear",
+        "point of view",
+        "new and creative"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'substantiate' mean?",
+      "options": [
+        "support with evidence",
+        "logical and clear",
+        "unclear",
+        "new and creative"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'validate' mean?",
+      "options": [
+        "confirm",
+        "unclear",
+        "logical and clear",
+        "new and creative"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'ambiguous' mean?",
+      "options": [
+        "logical and clear",
+        "point of view",
+        "new and creative",
+        "unclear"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'coherent' mean?",
+      "options": [
+        "logical and clear",
+        "unclear",
+        "new and creative",
+        "point of view"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'innovative' mean?",
+      "options": [
+        "point of view",
+        "new and creative",
+        "logical and clear",
+        "unclear"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'perspective' mean?",
+      "options": [
+        "new and creative",
+        "unclear",
+        "point of view",
+        "logical and clear"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'substantiate' mean?",
+      "options": [
+        "support with evidence",
+        "unclear",
+        "logical and clear",
+        "new and creative"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'validate' mean?",
+      "options": [
+        "confirm",
+        "logical and clear",
+        "new and creative",
+        "unclear"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'ambiguous' mean?",
+      "options": [
+        "unclear",
+        "new and creative",
+        "point of view",
+        "logical and clear"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'coherent' mean?",
+      "options": [
+        "new and creative",
+        "logical and clear",
+        "point of view",
+        "unclear"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'innovative' mean?",
+      "options": [
+        "new and creative",
+        "point of view",
+        "logical and clear",
+        "unclear"
+      ],
+      "answer": 0,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'perspective' mean?",
+      "options": [
+        "new and creative",
+        "unclear",
+        "logical and clear",
+        "point of view"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'substantiate' mean?",
+      "options": [
+        "unclear",
+        "support with evidence",
+        "new and creative",
+        "logical and clear"
+      ],
+      "answer": 1,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'validate' mean?",
+      "options": [
+        "unclear",
+        "logical and clear",
+        "confirm",
+        "new and creative"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'ambiguous' mean?",
+      "options": [
+        "point of view",
+        "new and creative",
+        "logical and clear",
+        "unclear"
+      ],
+      "answer": 3,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "ela",
+      "text": "What does 'coherent' mean?",
+      "options": [
+        "new and creative",
+        "point of view",
+        "logical and clear",
+        "unclear"
+      ],
+      "answer": 2,
+      "explanation": "Choose the closest meaning.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "Newton's third law says every action has an equal and opposite",
+      "options": [
+        "reaction",
+        "energy",
+        "force",
+        "momentum"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "Which organelle produces most ATP?",
+      "options": [
+        "mitochondrion",
+        "nucleus",
+        "vacuole",
+        "ribosome"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "In a chemical equation, reactants are found on the",
+      "options": [
+        "left",
+        "bottom",
+        "top",
+        "right"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "Newton's third law says every action has an equal and opposite",
+      "options": [
+        "force",
+        "reaction",
+        "momentum",
+        "energy"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "Which organelle produces most ATP?",
+      "options": [
+        "ribosome",
+        "nucleus",
+        "vacuole",
+        "mitochondrion"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "In a chemical equation, reactants are found on the",
+      "options": [
+        "left",
+        "right",
+        "bottom",
+        "top"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "Newton's third law says every action has an equal and opposite",
+      "options": [
+        "momentum",
+        "force",
+        "reaction",
+        "energy"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "Which organelle produces most ATP?",
+      "options": [
+        "vacuole",
+        "ribosome",
+        "mitochondrion",
+        "nucleus"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "In a chemical equation, reactants are found on the",
+      "options": [
+        "right",
+        "top",
+        "left",
+        "bottom"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "Newton's third law says every action has an equal and opposite",
+      "options": [
+        "momentum",
+        "energy",
+        "force",
+        "reaction"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "Which organelle produces most ATP?",
+      "options": [
+        "ribosome",
+        "nucleus",
+        "vacuole",
+        "mitochondrion"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "In a chemical equation, reactants are found on the",
+      "options": [
+        "bottom",
+        "left",
+        "right",
+        "top"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "Newton's third law says every action has an equal and opposite",
+      "options": [
+        "momentum",
+        "energy",
+        "reaction",
+        "force"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "Which organelle produces most ATP?",
+      "options": [
+        "vacuole",
+        "nucleus",
+        "mitochondrion",
+        "ribosome"
+      ],
+      "answer": 2,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "In a chemical equation, reactants are found on the",
+      "options": [
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "Newton's third law says every action has an equal and opposite",
+      "options": [
+        "force",
+        "momentum",
+        "energy",
+        "reaction"
+      ],
+      "answer": 3,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "Which organelle produces most ATP?",
+      "options": [
+        "vacuole",
+        "mitochondrion",
+        "nucleus",
+        "ribosome"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "In a chemical equation, reactants are found on the",
+      "options": [
+        "left",
+        "bottom",
+        "right",
+        "top"
+      ],
+      "answer": 0,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "Newton's third law says every action has an equal and opposite",
+      "options": [
+        "energy",
+        "reaction",
+        "momentum",
+        "force"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "science",
+      "text": "Which organelle produces most ATP?",
+      "options": [
+        "ribosome",
+        "mitochondrion",
+        "vacuole",
+        "nucleus"
+      ],
+      "answer": 1,
+      "explanation": "Use the science fact from the lesson.",
+      "type": "multiple_choice"
+    }
+  ]
+}
