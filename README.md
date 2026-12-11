@@ -1,3 +1,5 @@
+[中文说明](README_CN.md)
+
 # LearnFirst TV
 
 Study flashcards first, then answer to unlock screen time. Offline US K-8 bank.
