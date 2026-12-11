@@ -13,11 +13,11 @@
       "text": "What is 10 + 15?",
       "options": [
         "27",
-        "26",
+        "25",
         "24",
-        "25"
+        "26"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Compute step by step: What is 10 + 15?",
       "type": "multiple_choice"
     },
@@ -28,8 +28,8 @@
       "options": [
         "0",
         "6",
-        "2",
-        "1"
+        "1",
+        "2"
       ],
       "answer": 0,
       "explanation": "Compute step by step: What is 12 - 12?",
@@ -40,12 +40,12 @@
       "subject": "math",
       "text": "What is 13 + 20?",
       "options": [
+        "34",
         "32",
         "35",
-        "33",
-        "34"
+        "33"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Compute step by step: What is 13 + 20?",
       "type": "multiple_choice"
     },
@@ -54,12 +54,12 @@
       "subject": "math",
       "text": "What is 20 - 1?",
       "options": [
-        "19",
-        "18",
         "20",
-        "21"
+        "21",
+        "19",
+        "18"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Compute step by step: What is 20 - 1?",
       "type": "multiple_choice"
     },
@@ -68,12 +68,12 @@
       "subject": "math",
       "text": "What is 6 + 9?",
       "options": [
-        "17",
-        "16",
+        "15",
         "14",
-        "15"
+        "17",
+        "16"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Compute step by step: What is 6 + 9?",
       "type": "multiple_choice"
     },
@@ -82,8 +82,8 @@
       "subject": "math",
       "text": "What is 11 - 11?",
       "options": [
-        "1",
         "2",
+        "1",
         "0",
         "6"
       ],
@@ -96,12 +96,12 @@
       "subject": "math",
       "text": "What is 9 + 12?",
       "options": [
-        "21",
-        "22",
         "23",
-        "20"
+        "22",
+        "20",
+        "21"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Compute step by step: What is 9 + 12?",
       "type": "multiple_choice"
     },
@@ -110,12 +110,12 @@
       "subject": "math",
       "text": "What is 20 - 4?",
       "options": [
-        "15",
         "16",
         "18",
-        "17"
+        "17",
+        "15"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Compute step by step: What is 20 - 4?",
       "type": "multiple_choice"
     },
@@ -124,12 +124,12 @@
       "subject": "math",
       "text": "What is 14 + 12?",
       "options": [
+        "25",
         "26",
-        "27",
         "28",
-        "25"
+        "27"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Compute step by step: What is 14 + 12?",
       "type": "multiple_choice"
     },
@@ -139,9 +139,9 @@
       "text": "What is 20 - 19?",
       "options": [
         "0",
-        "3",
+        "2",
         "1",
-        "2"
+        "3"
       ],
       "answer": 2,
       "explanation": "Compute step by step: What is 20 - 19?",
@@ -152,12 +152,12 @@
       "subject": "math",
       "text": "What is 6 + 12?",
       "options": [
-        "17",
         "19",
-        "18",
-        "20"
+        "17",
+        "20",
+        "18"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Compute step by step: What is 6 + 12?",
       "type": "multiple_choice"
     },
@@ -166,12 +166,12 @@
       "subject": "math",
       "text": "What is 11 - 7?",
       "options": [
-        "6",
-        "3",
         "4",
-        "5"
+        "3",
+        "5",
+        "6"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Compute step by step: What is 11 - 7?",
       "type": "multiple_choice"
     },
@@ -180,12 +180,12 @@
       "subject": "math",
       "text": "What is 20 + 8?",
       "options": [
-        "29",
-        "28",
+        "30",
         "27",
-        "30"
+        "29",
+        "28"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Compute step by step: What is 20 + 8?",
       "type": "multiple_choice"
     },
@@ -195,9 +195,9 @@
       "text": "What is 9 - 8?",
       "options": [
         "1",
-        "2",
+        "3",
         "0",
-        "3"
+        "2"
       ],
       "answer": 0,
       "explanation": "Compute step by step: What is 9 - 8?",
@@ -208,12 +208,12 @@
       "subject": "math",
       "text": "What is 13 + 16?",
       "options": [
-        "29",
-        "28",
+        "30",
         "31",
-        "30"
+        "29",
+        "28"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Compute step by step: What is 13 + 16?",
       "type": "multiple_choice"
     },
@@ -223,11 +223,11 @@
       "text": "What is 10 - 8?",
       "options": [
         "3",
+        "4",
         "1",
-        "2",
-        "4"
+        "2"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Compute step by step: What is 10 - 8?",
       "type": "multiple_choice"
     },
@@ -236,12 +236,12 @@
       "subject": "math",
       "text": "What is 11 + 8?",
       "options": [
-        "21",
         "18",
-        "19",
-        "20"
+        "21",
+        "20",
+        "19"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Compute step by step: What is 11 + 8?",
       "type": "multiple_choice"
     },
@@ -250,12 +250,12 @@
       "subject": "math",
       "text": "What is 18 - 12?",
       "options": [
-        "7",
         "6",
-        "5",
-        "8"
+        "7",
+        "8",
+        "5"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Compute step by step: What is 18 - 12?",
       "type": "multiple_choice"
     },
@@ -265,8 +265,8 @@
       "text": "What is 14 + 8?",
       "options": [
         "21",
-        "24",
         "23",
+        "24",
         "22"
       ],
       "answer": 3,
@@ -278,10 +278,10 @@
       "subject": "math",
       "text": "What is 19 - 18?",
       "options": [
-        "3",
+        "2",
         "0",
         "1",
-        "2"
+        "3"
       ],
       "answer": 2,
       "explanation": "Compute step by step: What is 19 - 18?",
@@ -853,11 +853,11 @@
       "text": "What is 7 + 13?",
       "options": [
         "22",
-        "20",
         "19",
+        "20",
         "21"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Compute step by step: What is 7 + 13?",
       "type": "multiple_choice"
     },
@@ -867,11 +867,11 @@
       "text": "What is 19 - 15?",
       "options": [
         "3",
-        "6",
         "4",
-        "5"
+        "5",
+        "6"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Compute step by step: What is 19 - 15?",
       "type": "multiple_choice"
     },
@@ -880,12 +880,12 @@
       "subject": "math",
       "text": "What is 11 + 1?",
       "options": [
-        "11",
-        "13",
         "14",
-        "12"
+        "11",
+        "12",
+        "13"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Compute step by step: What is 11 + 1?",
       "type": "multiple_choice"
     },
@@ -894,8 +894,8 @@
       "subject": "math",
       "text": "What is 18 - 13?",
       "options": [
-        "6",
         "4",
+        "6",
         "5",
         "7"
       ],
@@ -908,12 +908,12 @@
       "subject": "math",
       "text": "What is 4 + 4?",
       "options": [
-        "8",
         "10",
         "9",
+        "8",
         "7"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Compute step by step: What is 4 + 4?",
       "type": "multiple_choice"
     },
@@ -923,8 +923,8 @@
       "text": "What is 12 - 11?",
       "options": [
         "1",
-        "2",
         "3",
+        "2",
         "0"
       ],
       "answer": 0,
@@ -937,8 +937,8 @@
       "text": "What is 8 + 14?",
       "options": [
         "22",
-        "23",
         "24",
+        "23",
         "21"
       ],
       "answer": 0,
@@ -950,8 +950,8 @@
       "subject": "math",
       "text": "What is 19 - 19?",
       "options": [
-        "2",
         "1",
+        "2",
         "6",
         "0"
       ],
@@ -964,12 +964,12 @@
       "subject": "math",
       "text": "What is 19 + 6?",
       "options": [
-        "25",
+        "26",
         "27",
         "24",
-        "26"
+        "25"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Compute step by step: What is 19 + 6?",
       "type": "multiple_choice"
     },
@@ -978,9 +978,9 @@
       "subject": "math",
       "text": "What is 17 - 17?",
       "options": [
-        "1",
-        "6",
         "2",
+        "6",
+        "1",
         "0"
       ],
       "answer": 3,
@@ -992,12 +992,12 @@
       "subject": "math",
       "text": "What is 12 + 5?",
       "options": [
-        "18",
         "19",
         "17",
+        "18",
         "16"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Compute step by step: What is 12 + 5?",
       "type": "multiple_choice"
     },
@@ -1006,12 +1006,12 @@
       "subject": "math",
       "text": "What is 11 - 2?",
       "options": [
-        "9",
         "10",
-        "11",
-        "8"
+        "8",
+        "9",
+        "11"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Compute step by step: What is 11 - 2?",
       "type": "multiple_choice"
     },
@@ -1020,12 +1020,12 @@
       "subject": "math",
       "text": "What is 11 + 8?",
       "options": [
-        "21",
         "18",
-        "20",
-        "19"
+        "21",
+        "19",
+        "20"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Compute step by step: What is 11 + 8?",
       "type": "multiple_choice"
     },
@@ -1035,9 +1035,9 @@
       "text": "What is 5 - 4?",
       "options": [
         "0",
-        "3",
+        "2",
         "1",
-        "2"
+        "3"
       ],
       "answer": 2,
       "explanation": "Compute step by step: What is 5 - 4?",
@@ -1049,11 +1049,11 @@
       "text": "What is 8 + 12?",
       "options": [
         "22",
-        "20",
         "19",
+        "20",
         "21"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Compute step by step: What is 8 + 12?",
       "type": "multiple_choice"
     },
@@ -1062,12 +1062,12 @@
       "subject": "math",
       "text": "What is 9 - 3?",
       "options": [
-        "6",
-        "5",
+        "7",
         "8",
-        "7"
+        "5",
+        "6"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Compute step by step: What is 9 - 3?",
       "type": "multiple_choice"
     },
@@ -1076,10 +1076,10 @@
       "subject": "math",
       "text": "What is 11 + 19?",
       "options": [
-        "32",
         "29",
+        "31",
         "30",
-        "31"
+        "32"
       ],
       "answer": 2,
       "explanation": "Compute step by step: What is 11 + 19?",
@@ -1090,12 +1090,12 @@
       "subject": "math",
       "text": "What is 15 - 13?",
       "options": [
+        "2",
         "4",
         "1",
-        "2",
         "3"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Compute step by step: What is 15 - 13?",
       "type": "multiple_choice"
     },
@@ -1104,9 +1104,9 @@
       "subject": "math",
       "text": "What is 20 + 10?",
       "options": [
-        "32",
         "29",
         "31",
+        "32",
         "30"
       ],
       "answer": 3,
@@ -1118,10 +1118,10 @@
       "subject": "math",
       "text": "What is 5 - 5?",
       "options": [
-        "2",
+        "1",
         "0",
         "6",
-        "1"
+        "2"
       ],
       "answer": 1,
       "explanation": "Compute step by step: What is 5 - 5?",
@@ -1692,12 +1692,12 @@
       "subject": "math",
       "text": "What is 10 x 9?",
       "options": [
-        "91",
-        "99",
         "81",
-        "90"
+        "90",
+        "91",
+        "99"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -1706,12 +1706,12 @@
       "subject": "math",
       "text": "What is 22 ÷ 2?",
       "options": [
-        "11",
-        "12",
+        "9",
         "13",
-        "9"
+        "12",
+        "11"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -1720,12 +1720,12 @@
       "subject": "math",
       "text": "What is 2 x 2?",
       "options": [
-        "4",
-        "5",
+        "2",
         "6",
-        "2"
+        "5",
+        "4"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -1734,12 +1734,12 @@
       "subject": "math",
       "text": "What is 6 ÷ 3?",
       "options": [
-        "5",
         "2",
+        "5",
         "3",
         "1"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -1748,12 +1748,12 @@
       "subject": "math",
       "text": "What is 2 x 7?",
       "options": [
-        "14",
-        "7",
+        "21",
         "15",
-        "21"
+        "14",
+        "7"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -1762,24 +1762,10 @@
       "subject": "math",
       "text": "What is 16 ÷ 2?",
       "options": [
+        "8",
         "10",
         "9",
-        "6",
-        "8"
-      ],
-      "answer": 3,
-      "explanation": "Use multiplication and division facts.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 3,
-      "subject": "math",
-      "text": "What is 10 x 6?",
-      "options": [
-        "60",
-        "61",
-        "66",
-        "54"
+        "6"
       ],
       "answer": 0,
       "explanation": "Use multiplication and division facts.",
@@ -1788,14 +1774,28 @@
     {
       "grade": 3,
       "subject": "math",
+      "text": "What is 10 x 6?",
+      "options": [
+        "54",
+        "61",
+        "66",
+        "60"
+      ],
+      "answer": 3,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
       "text": "What is 45 ÷ 5?",
       "options": [
-        "14",
-        "10",
         "9",
-        "4"
+        "10",
+        "4",
+        "14"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -1804,24 +1804,10 @@
       "subject": "math",
       "text": "What is 4 x 2?",
       "options": [
-        "9",
-        "6",
         "10",
-        "8"
-      ],
-      "answer": 3,
-      "explanation": "Use multiplication and division facts.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 3,
-      "subject": "math",
-      "text": "What is 18 ÷ 9?",
-      "options": [
-        "1",
-        "3",
-        "2",
-        "11"
+        "9",
+        "8",
+        "6"
       ],
       "answer": 2,
       "explanation": "Use multiplication and division facts.",
@@ -1830,12 +1816,12 @@
     {
       "grade": 3,
       "subject": "math",
-      "text": "What is 4 x 4?",
+      "text": "What is 18 ÷ 9?",
       "options": [
-        "12",
-        "20",
-        "17",
-        "16"
+        "3",
+        "11",
+        "1",
+        "2"
       ],
       "answer": 3,
       "explanation": "Use multiplication and division facts.",
@@ -1844,11 +1830,53 @@
     {
       "grade": 3,
       "subject": "math",
+      "text": "What is 4 x 4?",
+      "options": [
+        "16",
+        "12",
+        "20",
+        "17"
+      ],
+      "answer": 0,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
       "text": "What is 14 ÷ 7?",
       "options": [
-        "2",
         "9",
+        "1",
         "3",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 11 x 9?",
+      "options": [
+        "90",
+        "100",
+        "99",
+        "108"
+      ],
+      "answer": 2,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 3,
+      "subject": "math",
+      "text": "What is 72 ÷ 9?",
+      "options": [
+        "8",
+        "17",
+        "9",
         "1"
       ],
       "answer": 0,
@@ -1858,42 +1886,14 @@
     {
       "grade": 3,
       "subject": "math",
-      "text": "What is 11 x 9?",
-      "options": [
-        "99",
-        "90",
-        "100",
-        "108"
-      ],
-      "answer": 0,
-      "explanation": "Use multiplication and division facts.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 3,
-      "subject": "math",
-      "text": "What is 72 ÷ 9?",
-      "options": [
-        "9",
-        "1",
-        "17",
-        "8"
-      ],
-      "answer": 3,
-      "explanation": "Use multiplication and division facts.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 3,
-      "subject": "math",
       "text": "What is 2 x 4?",
       "options": [
-        "8",
         "12",
-        "4",
-        "9"
+        "8",
+        "9",
+        "4"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -1902,12 +1902,12 @@
       "subject": "math",
       "text": "What is 24 ÷ 2?",
       "options": [
-        "10",
-        "13",
         "14",
-        "12"
+        "12",
+        "10",
+        "13"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -1916,12 +1916,12 @@
       "subject": "math",
       "text": "What is 11 x 6?",
       "options": [
-        "66",
-        "60",
+        "72",
         "67",
-        "72"
+        "60",
+        "66"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -1930,12 +1930,12 @@
       "subject": "math",
       "text": "What is 30 ÷ 6?",
       "options": [
-        "11",
         "5",
         "1",
-        "6"
+        "6",
+        "11"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -1944,12 +1944,12 @@
       "subject": "math",
       "text": "What is 11 x 9?",
       "options": [
+        "99",
         "100",
         "90",
-        "99",
         "108"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -1958,12 +1958,12 @@
       "subject": "math",
       "text": "What is 27 ÷ 3?",
       "options": [
-        "6",
-        "9",
         "10",
-        "12"
+        "6",
+        "12",
+        "9"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -2532,12 +2532,12 @@
       "subject": "math",
       "text": "What is 9 x 9?",
       "options": [
-        "90",
         "82",
-        "81",
-        "72"
+        "72",
+        "90",
+        "81"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -2546,12 +2546,12 @@
       "subject": "math",
       "text": "What is 24 ÷ 2?",
       "options": [
-        "10",
         "14",
-        "12",
-        "13"
+        "10",
+        "13",
+        "12"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -2560,12 +2560,12 @@
       "subject": "math",
       "text": "What is 2 x 4?",
       "options": [
-        "12",
         "8",
-        "9",
-        "4"
+        "12",
+        "4",
+        "9"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -2574,12 +2574,12 @@
       "subject": "math",
       "text": "What is 84 ÷ 7?",
       "options": [
+        "5",
         "19",
         "13",
-        "12",
-        "5"
+        "12"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -2588,9 +2588,9 @@
       "subject": "math",
       "text": "What is 2 x 6?",
       "options": [
-        "13",
-        "18",
         "6",
+        "18",
+        "13",
         "12"
       ],
       "answer": 3,
@@ -2602,12 +2602,12 @@
       "subject": "math",
       "text": "What is 18 ÷ 6?",
       "options": [
-        "4",
         "3",
-        "1",
-        "9"
+        "4",
+        "9",
+        "1"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -2616,12 +2616,12 @@
       "subject": "math",
       "text": "What is 4 x 2?",
       "options": [
-        "9",
-        "8",
         "10",
-        "6"
+        "6",
+        "8",
+        "9"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -2630,12 +2630,12 @@
       "subject": "math",
       "text": "What is 18 ÷ 6?",
       "options": [
-        "9",
-        "3",
+        "1",
         "4",
-        "1"
+        "3",
+        "9"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -2644,12 +2644,12 @@
       "subject": "math",
       "text": "What is 11 x 8?",
       "options": [
-        "80",
-        "96",
         "89",
-        "88"
+        "88",
+        "96",
+        "80"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -2658,12 +2658,12 @@
       "subject": "math",
       "text": "What is 48 ÷ 4?",
       "options": [
-        "8",
-        "16",
         "12",
-        "13"
+        "13",
+        "8",
+        "16"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -2674,8 +2674,8 @@
       "options": [
         "19",
         "18",
-        "15",
-        "21"
+        "21",
+        "15"
       ],
       "answer": 1,
       "explanation": "Use multiplication and division facts.",
@@ -2687,9 +2687,9 @@
       "text": "What is 72 ÷ 6?",
       "options": [
         "12",
-        "13",
+        "6",
         "18",
-        "6"
+        "13"
       ],
       "answer": 0,
       "explanation": "Use multiplication and division facts.",
@@ -2700,38 +2700,10 @@
       "subject": "math",
       "text": "What is 10 x 9?",
       "options": [
-        "90",
         "99",
-        "91",
-        "81"
-      ],
-      "answer": 0,
-      "explanation": "Use multiplication and division facts.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 4,
-      "subject": "math",
-      "text": "What is 22 ÷ 2?",
-      "options": [
-        "11",
-        "13",
-        "9",
-        "12"
-      ],
-      "answer": 0,
-      "explanation": "Use multiplication and division facts.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 4,
-      "subject": "math",
-      "text": "What is 9 x 6?",
-      "options": [
-        "55",
-        "54",
-        "60",
-        "48"
+        "90",
+        "81",
+        "91"
       ],
       "answer": 1,
       "explanation": "Use multiplication and division facts.",
@@ -2740,14 +2712,42 @@
     {
       "grade": 4,
       "subject": "math",
-      "text": "What is 63 ÷ 7?",
+      "text": "What is 22 ÷ 2?",
       "options": [
-        "10",
-        "16",
         "9",
-        "2"
+        "12",
+        "11",
+        "13"
       ],
       "answer": 2,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 9 x 6?",
+      "options": [
+        "60",
+        "48",
+        "55",
+        "54"
+      ],
+      "answer": 3,
+      "explanation": "Use multiplication and division facts.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 4,
+      "subject": "math",
+      "text": "What is 63 ÷ 7?",
+      "options": [
+        "2",
+        "9",
+        "10",
+        "16"
+      ],
+      "answer": 1,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -2756,12 +2756,12 @@
       "subject": "math",
       "text": "What is 12 x 7?",
       "options": [
-        "77",
-        "91",
+        "85",
         "84",
-        "85"
+        "77",
+        "91"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -2770,12 +2770,12 @@
       "subject": "math",
       "text": "What is 21 ÷ 7?",
       "options": [
-        "4",
-        "10",
         "3",
-        "1"
+        "1",
+        "10",
+        "4"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -2784,12 +2784,12 @@
       "subject": "math",
       "text": "What is 8 x 2?",
       "options": [
-        "18",
-        "14",
         "16",
-        "17"
+        "17",
+        "14",
+        "18"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Use multiplication and division facts.",
       "type": "multiple_choice"
     },
@@ -2798,10 +2798,10 @@
       "subject": "math",
       "text": "What is 9 ÷ 3?",
       "options": [
-        "1",
-        "3",
         "4",
-        "6"
+        "3",
+        "6",
+        "1"
       ],
       "answer": 1,
       "explanation": "Use multiplication and division facts.",
@@ -3386,12 +3386,12 @@
       "subject": "math",
       "text": "What is 20% of 19?",
       "options": [
-        "4.8",
         "1.8",
         "5.7",
-        "3.8"
+        "3.8",
+        "4.8"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Convert the percent to a fraction and multiply.",
       "type": "multiple_choice"
     },
@@ -3401,9 +3401,9 @@
       "text": "What is 10% of 64?",
       "options": [
         "6.4",
-        "4.4",
         "12.8",
-        "7.4"
+        "7.4",
+        "4.4"
       ],
       "answer": 0,
       "explanation": "Convert the percent to a fraction and multiply.",
@@ -3414,24 +3414,10 @@
       "subject": "math",
       "text": "What is 50% of 63?",
       "options": [
-        "31.5",
-        "37.8",
         "29.5",
-        "32.5"
-      ],
-      "answer": 0,
-      "explanation": "Convert the percent to a fraction and multiply.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 5,
-      "subject": "math",
-      "text": "What is 25% of 31?",
-      "options": [
-        "8.75",
-        "10.85",
-        "5.75",
-        "7.75"
+        "37.8",
+        "32.5",
+        "31.5"
       ],
       "answer": 3,
       "explanation": "Convert the percent to a fraction and multiply.",
@@ -3440,12 +3426,12 @@
     {
       "grade": 5,
       "subject": "math",
-      "text": "What is 25% of 20?",
+      "text": "What is 25% of 31?",
       "options": [
-        "7",
-        "3",
-        "5",
-        "6"
+        "5.75",
+        "10.85",
+        "7.75",
+        "8.75"
       ],
       "answer": 2,
       "explanation": "Convert the percent to a fraction and multiply.",
@@ -3454,14 +3440,28 @@
     {
       "grade": 5,
       "subject": "math",
+      "text": "What is 25% of 20?",
+      "options": [
+        "6",
+        "3",
+        "7",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
       "text": "What is 50% of 71?",
       "options": [
-        "42.6",
-        "33.5",
         "35.5",
-        "36.5"
+        "33.5",
+        "36.5",
+        "42.6"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Convert the percent to a fraction and multiply.",
       "type": "multiple_choice"
     },
@@ -3471,23 +3471,9 @@
       "text": "What is 25% of 49?",
       "options": [
         "10.25",
-        "13.25",
         "12.25",
-        "17.15"
-      ],
-      "answer": 2,
-      "explanation": "Convert the percent to a fraction and multiply.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 5,
-      "subject": "math",
-      "text": "What is 20% of 23?",
-      "options": [
-        "6.9",
-        "4.6",
-        "5.6",
-        "2.6"
+        "17.15",
+        "13.25"
       ],
       "answer": 1,
       "explanation": "Convert the percent to a fraction and multiply.",
@@ -3496,11 +3482,25 @@
     {
       "grade": 5,
       "subject": "math",
+      "text": "What is 20% of 23?",
+      "options": [
+        "2.6",
+        "6.9",
+        "5.6",
+        "4.6"
+      ],
+      "answer": 3,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 5,
+      "subject": "math",
       "text": "What is 50% of 49?",
       "options": [
+        "25.5",
         "29.4",
         "22.5",
-        "25.5",
         "24.5"
       ],
       "answer": 3,
@@ -3513,11 +3513,11 @@
       "text": "What is 10% of 52?",
       "options": [
         "10.4",
-        "5.2",
         "3.2",
-        "6.2"
+        "6.2",
+        "5.2"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Convert the percent to a fraction and multiply.",
       "type": "multiple_choice"
     },
@@ -3526,12 +3526,12 @@
       "subject": "math",
       "text": "What is 25% of 33?",
       "options": [
-        "9.25",
         "8.25",
-        "11.55",
-        "6.25"
+        "9.25",
+        "6.25",
+        "11.55"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Convert the percent to a fraction and multiply.",
       "type": "multiple_choice"
     },
@@ -3541,11 +3541,11 @@
       "text": "What is 10% of 18?",
       "options": [
         "0",
+        "3.6",
         "2.8",
-        "1.8",
-        "3.6"
+        "1.8"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Convert the percent to a fraction and multiply.",
       "type": "multiple_choice"
     },
@@ -3555,8 +3555,8 @@
       "text": "What is 10% of 87?",
       "options": [
         "9.7",
-        "6.7",
         "17.4",
+        "6.7",
         "8.7"
       ],
       "answer": 3,
@@ -3568,12 +3568,12 @@
       "subject": "math",
       "text": "What is 20% of 54?",
       "options": [
-        "8.8",
-        "16.2",
+        "10.8",
         "11.8",
-        "10.8"
+        "16.2",
+        "8.8"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Convert the percent to a fraction and multiply.",
       "type": "multiple_choice"
     },
@@ -3582,12 +3582,12 @@
       "subject": "math",
       "text": "What is 10% of 36?",
       "options": [
-        "1.6",
-        "7.2",
         "4.6",
-        "3.6"
+        "3.6",
+        "7.2",
+        "1.6"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Convert the percent to a fraction and multiply.",
       "type": "multiple_choice"
     },
@@ -3596,8 +3596,8 @@
       "subject": "math",
       "text": "What is 20% of 25?",
       "options": [
-        "6",
         "7.5",
+        "6",
         "3",
         "5"
       ],
@@ -3610,12 +3610,12 @@
       "subject": "math",
       "text": "What is 50% of 37?",
       "options": [
-        "22.2",
-        "18.5",
+        "16.5",
         "19.5",
-        "16.5"
+        "22.2",
+        "18.5"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Convert the percent to a fraction and multiply.",
       "type": "multiple_choice"
     },
@@ -3624,12 +3624,12 @@
       "subject": "math",
       "text": "What is 25% of 62?",
       "options": [
-        "16.5",
         "21.7",
         "13.5",
-        "15.5"
+        "15.5",
+        "16.5"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Convert the percent to a fraction and multiply.",
       "type": "multiple_choice"
     },
@@ -3639,11 +3639,11 @@
       "text": "What is 10% of 32?",
       "options": [
         "4.2",
-        "6.4",
         "1.2",
-        "3.2"
+        "3.2",
+        "6.4"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Convert the percent to a fraction and multiply.",
       "type": "multiple_choice"
     },
@@ -4226,8 +4226,8 @@
       "subject": "math",
       "text": "What is 25% of 38?",
       "options": [
-        "13.3",
         "7.5",
+        "13.3",
         "9.5",
         "10.5"
       ],
@@ -4240,12 +4240,12 @@
       "subject": "math",
       "text": "What is 25% of 48?",
       "options": [
-        "12",
         "10",
+        "13",
         "16.8",
-        "13"
+        "12"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Convert the percent to a fraction and multiply.",
       "type": "multiple_choice"
     },
@@ -4254,12 +4254,12 @@
       "subject": "math",
       "text": "What is 25% of 45?",
       "options": [
-        "11.25",
         "12.25",
+        "9.25",
         "15.75",
-        "9.25"
+        "11.25"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Convert the percent to a fraction and multiply.",
       "type": "multiple_choice"
     },
@@ -4268,12 +4268,12 @@
       "subject": "math",
       "text": "What is 10% of 26?",
       "options": [
-        "5.2",
-        "3.6",
         "2.6",
+        "3.6",
+        "5.2",
         "0.6"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Convert the percent to a fraction and multiply.",
       "type": "multiple_choice"
     },
@@ -4296,10 +4296,10 @@
       "subject": "math",
       "text": "What is 50% of 87?",
       "options": [
-        "41.5",
-        "43.5",
         "44.5",
-        "52.2"
+        "43.5",
+        "52.2",
+        "41.5"
       ],
       "answer": 1,
       "explanation": "Convert the percent to a fraction and multiply.",
@@ -4310,12 +4310,12 @@
       "subject": "math",
       "text": "What is 10% of 42?",
       "options": [
-        "4.2",
-        "5.2",
+        "8.4",
         "2.2",
-        "8.4"
+        "5.2",
+        "4.2"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Convert the percent to a fraction and multiply.",
       "type": "multiple_choice"
     },
@@ -4325,9 +4325,9 @@
       "text": "What is 10% of 19?",
       "options": [
         "2.9",
-        "3.8",
+        "0",
         "1.9",
-        "0"
+        "3.8"
       ],
       "answer": 2,
       "explanation": "Convert the percent to a fraction and multiply.",
@@ -4340,8 +4340,8 @@
       "options": [
         "10.5",
         "9.5",
-        "7.5",
-        "11.4"
+        "11.4",
+        "7.5"
       ],
       "answer": 1,
       "explanation": "Convert the percent to a fraction and multiply.",
@@ -4352,12 +4352,12 @@
       "subject": "math",
       "text": "What is 50% of 53?",
       "options": [
-        "24.5",
-        "31.8",
         "27.5",
-        "26.5"
+        "24.5",
+        "26.5",
+        "31.8"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Convert the percent to a fraction and multiply.",
       "type": "multiple_choice"
     },
@@ -4380,12 +4380,12 @@
       "subject": "math",
       "text": "What is 20% of 60?",
       "options": [
-        "10",
-        "13",
+        "12",
         "18",
-        "12"
+        "13",
+        "10"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Convert the percent to a fraction and multiply.",
       "type": "multiple_choice"
     },
@@ -4408,12 +4408,12 @@
       "subject": "math",
       "text": "What is 20% of 55?",
       "options": [
-        "12",
-        "11",
         "16.5",
-        "9"
+        "9",
+        "12",
+        "11"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Convert the percent to a fraction and multiply.",
       "type": "multiple_choice"
     },
@@ -4423,23 +4423,9 @@
       "text": "What is 25% of 76?",
       "options": [
         "26.6",
-        "17",
         "19",
-        "20"
-      ],
-      "answer": 2,
-      "explanation": "Convert the percent to a fraction and multiply.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 6,
-      "subject": "math",
-      "text": "What is 50% of 83?",
-      "options": [
-        "39.5",
-        "41.5",
-        "49.8",
-        "42.5"
+        "20",
+        "17"
       ],
       "answer": 1,
       "explanation": "Convert the percent to a fraction and multiply.",
@@ -4448,26 +4434,12 @@
     {
       "grade": 6,
       "subject": "math",
-      "text": "What is 10% of 34?",
+      "text": "What is 50% of 83?",
       "options": [
-        "3.4",
-        "6.8",
-        "4.4",
-        "1.4"
-      ],
-      "answer": 0,
-      "explanation": "Convert the percent to a fraction and multiply.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 6,
-      "subject": "math",
-      "text": "What is 20% of 19?",
-      "options": [
-        "1.8",
-        "5.7",
-        "3.8",
-        "4.8"
+        "49.8",
+        "39.5",
+        "41.5",
+        "42.5"
       ],
       "answer": 2,
       "explanation": "Convert the percent to a fraction and multiply.",
@@ -4476,12 +4448,40 @@
     {
       "grade": 6,
       "subject": "math",
+      "text": "What is 10% of 34?",
+      "options": [
+        "1.4",
+        "3.4",
+        "4.4",
+        "6.8"
+      ],
+      "answer": 1,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
+      "text": "What is 20% of 19?",
+      "options": [
+        "5.7",
+        "3.8",
+        "4.8",
+        "1.8"
+      ],
+      "answer": 1,
+      "explanation": "Convert the percent to a fraction and multiply.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 6,
+      "subject": "math",
       "text": "What is 20% of 32?",
       "options": [
-        "7.4",
+        "9.6",
         "6.4",
         "4.4",
-        "9.6"
+        "7.4"
       ],
       "answer": 1,
       "explanation": "Convert the percent to a fraction and multiply.",
@@ -5052,24 +5052,10 @@
       "subject": "math",
       "text": "Solve for x: 12x + 12 = 108",
       "options": [
+        "9",
         "10",
         "8",
-        "9",
         "7"
-      ],
-      "answer": 1,
-      "explanation": "Subtract the constant, then divide by the coefficient.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 7,
-      "subject": "math",
-      "text": "Solve for x: 3x + 12 = 39",
-      "options": [
-        "10",
-        "8",
-        "9",
-        "11"
       ],
       "answer": 2,
       "explanation": "Subtract the constant, then divide by the coefficient.",
@@ -5078,14 +5064,28 @@
     {
       "grade": 7,
       "subject": "math",
-      "text": "Solve for x: 7x + 16 = 30",
+      "text": "Solve for x: 3x + 12 = 39",
       "options": [
-        "1",
-        "4",
-        "3",
-        "2"
+        "8",
+        "11",
+        "10",
+        "9"
       ],
       "answer": 3,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 7,
+      "subject": "math",
+      "text": "Solve for x: 7x + 16 = 30",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      "answer": 1,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5095,11 +5095,11 @@
       "text": "Solve for x: 10x + 15 = 55",
       "options": [
         "3",
-        "5",
         "6",
-        "4"
+        "4",
+        "5"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5109,11 +5109,11 @@
       "text": "Solve for x: 11x + 10 = 32",
       "options": [
         "3",
+        "2",
         "4",
-        "1",
-        "2"
+        "1"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5122,12 +5122,12 @@
       "subject": "math",
       "text": "Solve for x: 3x + 13 = 22",
       "options": [
+        "4",
         "3",
         "5",
-        "2",
-        "4"
+        "2"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5137,11 +5137,11 @@
       "text": "Solve for x: 3x + 17 = 38",
       "options": [
         "8",
-        "6",
         "7",
+        "6",
         "9"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5150,12 +5150,12 @@
       "subject": "math",
       "text": "Solve for x: 3x + 3 = 15",
       "options": [
+        "4",
         "6",
         "5",
-        "4",
         "3"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5164,12 +5164,12 @@
       "subject": "math",
       "text": "Solve for x: 5x + 2 = 37",
       "options": [
-        "7",
+        "6",
         "8",
         "9",
-        "6"
+        "7"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5179,8 +5179,8 @@
       "text": "Solve for x: 5x + 3 = 28",
       "options": [
         "7",
-        "4",
         "6",
+        "4",
         "5"
       ],
       "answer": 3,
@@ -5192,12 +5192,12 @@
       "subject": "math",
       "text": "Solve for x: 12x + 9 = 105",
       "options": [
-        "10",
         "9",
         "8",
+        "10",
         "7"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5207,11 +5207,11 @@
       "text": "Solve for x: 10x + 6 = 86",
       "options": [
         "7",
+        "9",
         "10",
-        "8",
-        "9"
+        "8"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5221,11 +5221,11 @@
       "text": "Solve for x: 11x + 7 = 95",
       "options": [
         "7",
+        "9",
         "10",
-        "8",
-        "9"
+        "8"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5234,12 +5234,12 @@
       "subject": "math",
       "text": "Solve for x: 2x + 17 = 29",
       "options": [
-        "6",
-        "8",
         "7",
-        "5"
+        "5",
+        "6",
+        "8"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5248,12 +5248,12 @@
       "subject": "math",
       "text": "Solve for x: 2x + 9 = 27",
       "options": [
-        "8",
-        "9",
+        "11",
         "10",
-        "11"
+        "8",
+        "9"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5262,12 +5262,12 @@
       "subject": "math",
       "text": "Solve for x: 4x + 17 = 53",
       "options": [
-        "8",
-        "9",
         "11",
-        "10"
+        "10",
+        "9",
+        "8"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5276,12 +5276,12 @@
       "subject": "math",
       "text": "Solve for x: 6x + 10 = 46",
       "options": [
-        "8",
-        "6",
+        "5",
         "7",
-        "5"
+        "6",
+        "8"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5290,10 +5290,10 @@
       "subject": "math",
       "text": "Solve for x: 6x + 10 = 40",
       "options": [
-        "4",
+        "6",
         "5",
         "7",
-        "6"
+        "4"
       ],
       "answer": 1,
       "explanation": "Subtract the constant, then divide by the coefficient.",
@@ -5305,11 +5305,11 @@
       "text": "Solve for x: 7x + 2 = 51",
       "options": [
         "8",
-        "6",
         "7",
+        "6",
         "9"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5318,12 +5318,12 @@
       "subject": "math",
       "text": "Solve for x: 5x + 1 = 31",
       "options": [
-        "8",
-        "7",
+        "5",
         "6",
-        "5"
+        "7",
+        "8"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5892,6 +5892,48 @@
       "subject": "math",
       "text": "Solve for x: 6x + 16 = 28",
       "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 3x + 19 = 40",
+      "options": [
+        "8",
+        "9",
+        "7",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 4x + 20 = 36",
+      "options": [
+        "4",
+        "6",
+        "3",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 9x + 3 = 21",
+      "options": [
         "1",
         "3",
         "4",
@@ -5904,56 +5946,14 @@
     {
       "grade": 8,
       "subject": "math",
-      "text": "Solve for x: 3x + 19 = 40",
-      "options": [
-        "8",
-        "9",
-        "6",
-        "7"
-      ],
-      "answer": 3,
-      "explanation": "Subtract the constant, then divide by the coefficient.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 8,
-      "subject": "math",
-      "text": "Solve for x: 4x + 20 = 36",
-      "options": [
-        "6",
-        "5",
-        "3",
-        "4"
-      ],
-      "answer": 3,
-      "explanation": "Subtract the constant, then divide by the coefficient.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 8,
-      "subject": "math",
-      "text": "Solve for x: 9x + 3 = 21",
-      "options": [
-        "2",
-        "3",
-        "1",
-        "4"
-      ],
-      "answer": 0,
-      "explanation": "Subtract the constant, then divide by the coefficient.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 8,
-      "subject": "math",
       "text": "Solve for x: 9x + 17 = 80",
       "options": [
-        "6",
         "7",
+        "6",
         "8",
         "9"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5963,11 +5963,11 @@
       "text": "Solve for x: 3x + 12 = 24",
       "options": [
         "3",
+        "6",
         "5",
-        "4",
-        "6"
+        "4"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
@@ -5977,8 +5977,8 @@
       "text": "Solve for x: 3x + 15 = 30",
       "options": [
         "7",
-        "4",
         "6",
+        "4",
         "5"
       ],
       "answer": 3,
@@ -5991,51 +5991,9 @@
       "text": "Solve for x: 7x + 16 = 65",
       "options": [
         "8",
-        "6",
         "7",
+        "6",
         "9"
-      ],
-      "answer": 2,
-      "explanation": "Subtract the constant, then divide by the coefficient.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 8,
-      "subject": "math",
-      "text": "Solve for x: 12x + 17 = 125",
-      "options": [
-        "10",
-        "8",
-        "11",
-        "9"
-      ],
-      "answer": 3,
-      "explanation": "Subtract the constant, then divide by the coefficient.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 8,
-      "subject": "math",
-      "text": "Solve for x: 8x + 9 = 33",
-      "options": [
-        "3",
-        "2",
-        "5",
-        "4"
-      ],
-      "answer": 0,
-      "explanation": "Subtract the constant, then divide by the coefficient.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 8,
-      "subject": "math",
-      "text": "Solve for x: 8x + 7 = 79",
-      "options": [
-        "11",
-        "9",
-        "10",
-        "8"
       ],
       "answer": 1,
       "explanation": "Subtract the constant, then divide by the coefficient.",
@@ -6044,39 +6002,11 @@
     {
       "grade": 8,
       "subject": "math",
-      "text": "Solve for x: 12x + 20 = 68",
+      "text": "Solve for x: 12x + 17 = 125",
       "options": [
-        "6",
-        "3",
-        "4",
-        "5"
-      ],
-      "answer": 2,
-      "explanation": "Subtract the constant, then divide by the coefficient.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 8,
-      "subject": "math",
-      "text": "Solve for x: 3x + 2 = 11",
-      "options": [
-        "3",
-        "4",
-        "5",
-        "2"
-      ],
-      "answer": 0,
-      "explanation": "Subtract the constant, then divide by the coefficient.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 8,
-      "subject": "math",
-      "text": "Solve for x: 8x + 18 = 82",
-      "options": [
-        "9",
-        "7",
         "8",
+        "11",
+        "9",
         "10"
       ],
       "answer": 2,
@@ -6086,24 +6016,10 @@
     {
       "grade": 8,
       "subject": "math",
-      "text": "Solve for x: 12x + 7 = 55",
+      "text": "Solve for x: 8x + 9 = 33",
       "options": [
-        "6",
-        "5",
-        "3",
-        "4"
-      ],
-      "answer": 3,
-      "explanation": "Subtract the constant, then divide by the coefficient.",
-      "type": "multiple_choice"
-    },
-    {
-      "grade": 8,
-      "subject": "math",
-      "text": "Solve for x: 8x + 17 = 41",
-      "options": [
-        "5",
         "4",
+        "5",
         "3",
         "2"
       ],
@@ -6114,12 +6030,12 @@
     {
       "grade": 8,
       "subject": "math",
-      "text": "Solve for x: 8x + 10 = 74",
+      "text": "Solve for x: 8x + 7 = 79",
       "options": [
-        "8",
-        "10",
         "9",
-        "7"
+        "10",
+        "8",
+        "11"
       ],
       "answer": 0,
       "explanation": "Subtract the constant, then divide by the coefficient.",
@@ -6128,11 +6044,25 @@
     {
       "grade": 8,
       "subject": "math",
-      "text": "Solve for x: 3x + 3 = 21",
+      "text": "Solve for x: 12x + 20 = 68",
       "options": [
-        "8",
-        "7",
-        "6",
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 3x + 2 = 11",
+      "options": [
+        "4",
+        "2",
+        "3",
         "5"
       ],
       "answer": 2,
@@ -6142,12 +6072,54 @@
     {
       "grade": 8,
       "subject": "math",
-      "text": "Solve for x: 7x + 10 = 59",
+      "text": "Solve for x: 8x + 18 = 82",
       "options": [
-        "9",
-        "6",
+        "8",
         "7",
-        "8"
+        "10",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 12x + 7 = 55",
+      "options": [
+        "4",
+        "6",
+        "3",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 8x + 17 = 41",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 8x + 10 = 74",
+      "options": [
+        "10",
+        "9",
+        "8",
+        "7"
       ],
       "answer": 2,
       "explanation": "Subtract the constant, then divide by the coefficient.",
@@ -6156,14 +6128,42 @@
     {
       "grade": 8,
       "subject": "math",
-      "text": "Solve for x: 11x + 14 = 80",
+      "text": "Solve for x: 3x + 3 = 21",
       "options": [
-        "7",
         "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 7x + 10 = 59",
+      "options": [
+        "9",
+        "7",
         "6",
         "8"
       ],
-      "answer": 2,
+      "answer": 1,
+      "explanation": "Subtract the constant, then divide by the coefficient.",
+      "type": "multiple_choice"
+    },
+    {
+      "grade": 8,
+      "subject": "math",
+      "text": "Solve for x: 11x + 14 = 80",
+      "options": [
+        "6",
+        "8",
+        "7",
+        "5"
+      ],
+      "answer": 0,
       "explanation": "Subtract the constant, then divide by the coefficient.",
       "type": "multiple_choice"
     },
